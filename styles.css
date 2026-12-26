@@ -425,3 +425,16 @@ body.menu-open{overflow:hidden}
 .aside-card li.with-dot{display:flex;gap:.625rem}
 .aside-card li.with-dot::before{content:"";margin-top:.7rem;width:4px;height:4px;flex:none;background:var(--accent)}
 .aside-card p{margin-top:.75rem;font-size:12px;line-height:1.9;color:rgba(38,52,41,.65)}
+
+.logo-image {
+  width: 54px;
+  height: 54px;
+  object-fit: contain;
+  display: block;
+  flex-shrink: 0;
+}
+
+.logo-text {
+  display: flex;
+  flex-direction: column;
+}
